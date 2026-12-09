@@ -20,12 +20,12 @@ jobs:
     strategy:
       matrix:
         # Define both services here to run in parallel
-        service: [langgraph-agent, chat-assistance]
+        service: [langgraph-agent, chat-assistant]
         include:
           - service: langgraph-agent
             repo: langgraph-agent
-          - service: chat-assistance
-            repo: chat-assistance
+          - service: chat-assistant
+            repo: chat-assistant
 
     steps:
       - name: Checkout Code
